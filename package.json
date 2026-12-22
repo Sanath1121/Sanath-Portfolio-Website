@@ -1,17 +1,30 @@
 {
   "name": "sanath-portfolio",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
+  "description": "Minimalist editorial dark-mode Scrollytelling Portfolio for Vemula Sanath Chandra — built with Next.js App Router, TypeScript, Tailwind CSS v4, Framer Motion, and Lenis.",
+  "author": "Vemula Sanath Chandra",
+  "license": "MIT",
+  "homepage": "https://sanath1121.github.io/Sanath-Portfolio-Website",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Sanath1121/Sanath-Portfolio-Website.git"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit"
   },
   "dependencies": {
+    "framer-motion": "^15.0.3",
+    "lenis": "^1.3.32",
+    "lucide-react": "^1.95.0",
     "next": "16.5.3",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "sonner": "^2.0.8"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
